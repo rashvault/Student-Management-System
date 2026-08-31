@@ -1,0 +1,6 @@
+{
+  "name": "Indian College Student Management System",
+  "description": "Comprehensive student management system for Indian Board / College level tracking student profiles, 10-point CGPA grades, CIE/SEE marks, and 75% attendance compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
